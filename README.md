@@ -8,7 +8,7 @@ This repository contains Python programs and code examples demonstrating how to 
 ## 🛠️ Included Libraries
 * **NumPy** – Numerical computing and arrays
 * **Pandas** – Data analysis and manipulation
-* **Matplotlib** – Data visualization and plotting
+<!-- * **Matplotlib** – Data visualization and plotting -->
 
 ## 🚀 Getting Started
 
